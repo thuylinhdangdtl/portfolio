@@ -1332,9 +1332,11 @@ button {
   cursor: pointer;
 }
 
-.photo-slot:not(.has-image) .slot-controls,
-.photo-slot:hover .slot-controls,
-.photo-slot:focus-within .slot-controls {
+.photo-slot.has-image .slot-controls {
+  display: none;
+}
+
+.photo-slot:not(.has-image) .slot-controls {
   opacity: 1;
 }
 
