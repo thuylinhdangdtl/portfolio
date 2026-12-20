@@ -1,0 +1,1342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Đặng Thủy Linh — Hospitality Management, Music &amp; Art Portfolio</title>
+  <meta name="description" content="Online portfolio of Đặng Thủy Linh — 4th-year Hospitality Management scholar at Foreign Trade University (FTU), Fairmont Hanoi & Hyatt Regency Danang alumna, 17-year ABRSM pianist, vocalist, and visual artist." />
+
+  <!-- Editorial & Luxury Typography (2 Fonts: Cormorant Garamond & Plus Jakarta Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Scroll Reading Progress Hairline -->
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Luxury Welcome Curtain (Solves browser audio autoplay gracefully) -->
+  <div id="welcome-curtain" class="welcome-curtain" role="dialog" aria-modal="true" aria-labelledby="curtain-title">
+    <div class="curtain-botanical-tl" aria-hidden="true">
+      <svg viewBox="0 0 260 260" fill="none">
+        <path d="M12 220 C40 160, 75 110, 145 72 C110 115, 92 162, 85 225" stroke="url(#goldGradCurtain)" stroke-width="1.1"/>
+        <path d="M25 140 C65 118, 120 105, 195 112 C138 134, 98 156, 68 195" stroke="url(#goldGradCurtain)" stroke-width="1"/>
+        <path d="M62 60 C98 78, 132 108, 152 152 C112 132, 85 104, 62 60 Z" stroke="url(#goldGradCurtain)" stroke-width="0.9"/>
+        <circle cx="152" cy="72" r="3" fill="#E5C773"/>
+        <circle cx="195" cy="112" r="2.2" fill="#E5C773"/>
+        <defs>
+          <linearGradient id="goldGradCurtain" x1="0" y1="0" x2="260" y2="260">
+            <stop offset="0%" stop-color="#F3DFA2"/>
+            <stop offset="50%" stop-color="#D4AF37"/>
+            <stop offset="100%" stop-color="#9A7624"/>
+          </linearGradient>
+        </defs>
+      </svg>
+    </div>
+
+    <div class="curtain-inner">
+      <p class="curtain-eyebrow">Digital Portfolio</p>
+      <h1 id="curtain-title" class="curtain-name">Đặng Thủy Linh</h1>
+      <p class="curtain-script">Hospitality Management &amp; Classical Piano</p>
+      <div class="curtain-divider">
+        <span></span><i>♪</i><span></span>
+      </div>
+      <p class="curtain-sub">
+        Foreign Trade University, Hanoi
+      </p>
+      <div class="curtain-actions">
+        <button id="enter-with-music" class="btn-gold">
+          Enter with Music
+        </button>
+        <button id="enter-silently" class="btn-ghost-gold">
+          Enter without Music
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Top Editorial Navigation -->
+  <header id="site-header" class="site-header">
+    <nav class="nav-container" aria-label="Main navigation">
+      <a href="#hero" class="brand-mark">
+        <span class="brand-text">
+          <strong>Đặng Thủy Linh</strong>
+        </span>
+      </a>
+
+      <button id="mobile-menu-toggle" class="mobile-menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul id="nav-links" class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#academics">Academics</a></li>
+        <li><a href="#artistry">Artistry</a></li>
+        <li><a href="#leadership">Leadership</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li class="nav-cta-item">
+          <button type="button" class="btn-nav-cv" data-open-cv>View CV</button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============================================================
+         HERO SECTION — DEEP MIDNIGHT NAVY & METALLIC GOLD
+    ============================================================= -->
+    <section id="hero" class="section section-navy hero-section">
+      <!-- Watercolor & Botanical Corner Decorations inspired by Fairmont Invitation -->
+      <div class="watercolor-wash wash-tl" aria-hidden="true"></div>
+      <div class="watercolor-wash wash-br" aria-hidden="true"></div>
+
+      <svg class="hero-floral-left" viewBox="0 0 380 540" fill="none" aria-hidden="true">
+        <g stroke="url(#heroGold)" stroke-width="1.05" opacity="0.58">
+          <path d="M-20 120 C70 90, 155 120, 210 195 C140 205, 65 182, -20 120 Z"/>
+          <path d="M-10 120 C95 45, 200 45, 275 110 C195 148, 100 155, -10 120 Z"/>
+          <path d="M10 165 C95 190, 165 255, 195 340 C115 320, 50 260, 10 165 Z"/>
+          <path d="M-30 280 C60 250, 145 275, 205 345 C120 365, 45 345, -30 280 Z"/>
+          <path d="M-20 410 C60 365, 140 375, 190 435 C120 465, 45 455, -20 410 Z"/>
+          <path d="M40 125 C115 110, 175 135, 225 185" stroke-dasharray="2 3"/>
+          <path d="M25 280 C95 275, 150 300, 190 340" stroke-dasharray="2 3"/>
+          <circle cx="275" cy="110" r="3.5" fill="#E5C773"/>
+          <circle cx="210" cy="195" r="2.8" fill="#E5C773"/>
+          <circle cx="195" cy="340" r="3" fill="#E5C773"/>
+        </g>
+        <defs>
+          <linearGradient id="heroGold" x1="0" y1="0" x2="380" y2="540">
+            <stop offset="0%" stop-color="#F6E5AF"/>
+            <stop offset="50%" stop-color="#D4AF37"/>
+            <stop offset="100%" stop-color="#8A681C"/>
+          </linearGradient>
+        </defs>
+      </svg>
+
+      <svg class="hero-floral-right" viewBox="0 0 320 320" fill="none" aria-hidden="true">
+        <g stroke="url(#heroGold2)" stroke-width="1" opacity="0.48">
+          <path d="M320 40 C240 40, 185 85, 165 155 C225 140, 275 100, 320 40 Z"/>
+          <path d="M310 120 C235 125, 185 165, 170 225 C235 215, 285 175, 310 120 Z"/>
+          <circle cx="220" cy="70" r="28" stroke-opacity="0.45"/>
+          <circle cx="220" cy="70" r="18" stroke-opacity="0.35"/>
+          <circle cx="165" cy="155" r="2.5" fill="#E5C773"/>
+        </g>
+        <defs>
+          <linearGradient id="heroGold2" x1="0" y1="0" x2="320" y2="320">
+            <stop offset="0%" stop-color="#F3DFA2"/>
+            <stop offset="100%" stop-color="#A8822A"/>
+          </linearGradient>
+        </defs>
+      </svg>
+
+      <!-- Abstract Editorial Illustration (Resonance Arcs, Soundwaves & Piano Geometry) -->
+      <svg class="hero-abstract-art" data-parallax="0.16" viewBox="0 0 1200 760" fill="none" aria-hidden="true">
+        <defs>
+          <radialGradient id="absGlow" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.34"/>
+            <stop offset="55%" stop-color="#1E3C8A" stop-opacity="0.18"/>
+            <stop offset="100%" stop-color="#05102E" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="absGoldStroke" x1="0" y1="0" x2="1200" y2="760">
+            <stop offset="0%" stop-color="#F6E5AF" stop-opacity="0.82"/>
+            <stop offset="50%" stop-color="#D4AF37" stop-opacity="0.48"/>
+            <stop offset="100%" stop-color="#536892" stop-opacity="0.28"/>
+          </linearGradient>
+        </defs>
+
+        <!-- Soft luminous ambient aura behind portrait & center -->
+        <circle cx="840" cy="360" r="320" fill="url(#absGlow)"/>
+        <circle cx="320" cy="430" r="240" fill="url(#absGlow)" opacity="0.78"/>
+
+        <!-- Abstract concentric resonance rings & tilted orbital ellipses -->
+        <g stroke="url(#absGoldStroke)" stroke-width="1.15">
+          <ellipse class="orbit-ring" cx="845" cy="355" rx="310" ry="185" transform="rotate(-18 845 355)"/>
+          <ellipse class="orbit-ring-rev" cx="845" cy="355" rx="255" ry="340" transform="rotate(24 845 355)" stroke-dasharray="4 6"/>
+          <circle cx="845" cy="355" r="225" stroke-opacity="0.38"/>
+        </g>
+
+        <!-- Sweeping abstract soundwave & grand-piano lid curves -->
+        <g stroke="url(#absGoldStroke)" stroke-width="1.4">
+          <path d="M-40 520 C210 380, 420 620, 680 420 C880 265, 1040 340, 1260 190"/>
+          <path d="M-40 555 C240 420, 450 650, 710 455 C910 305, 1060 375, 1260 225" stroke-opacity="0.65"/>
+          <path d="M120 110 C380 240, 520 90, 780 230 C980 335, 1100 220, 1250 280" stroke-opacity="0.48"/>
+        </g>
+
+        <!-- Vertical rhythmic harp/piano string accents -->
+        <g stroke="#E5C773" stroke-opacity="0.36" stroke-width="1.15">
+          <line x1="560" y1="150" x2="560" y2="545"/>
+          <line x1="576" y1="180" x2="576" y2="515"/>
+          <line x1="592" y1="210" x2="592" y2="485"/>
+          <line x1="608" y1="240" x2="608" y2="455"/>
+        </g>
+
+        <!-- Geometric floating diamond & constellation nodes -->
+        <g fill="#F4E2A9" fill-opacity="0.72">
+          <circle cx="560" cy="150" r="2.8"/>
+          <circle cx="680" cy="420" r="3.8"/>
+          <circle cx="1055" cy="215" r="3.2"/>
+          <circle cx="485" cy="522" r="2.8"/>
+          <polygon points="620,132 626,138 620,144 614,138"/>
+          <polygon points="1115,470 1122,477 1115,484 1108,477"/>
+        </g>
+      </svg>
+
+      <!-- Piano Keys & Flowing Musical Staff Layer -->
+      <svg class="hero-piano-bg" viewBox="0 0 1200 320" fill="none" aria-hidden="true">
+        <g opacity="0.28" stroke="#E5C773" stroke-width="1.2">
+          <path d="M-20 220 C240 155, 480 285, 760 205 C960 150, 1100 185, 1230 140"/>
+          <path d="M-20 232 C240 167, 480 297, 760 217 C960 162, 1100 197, 1230 152"/>
+          <path d="M-20 244 C240 179, 480 309, 760 229 C960 174, 1100 209, 1230 164"/>
+          <path d="M-20 256 C240 191, 480 321, 760 241 C960 186, 1100 221, 1230 176"/>
+          <path d="M-20 268 C240 203, 480 333, 760 253 C960 198, 1100 233, 1230 188"/>
+          <rect x="40" y="255" width="18" height="65" rx="2"/>
+          <rect x="60" y="255" width="18" height="65" rx="2"/>
+          <rect x="80" y="255" width="18" height="65" rx="2"/>
+          <rect x="100" y="255" width="18" height="65" rx="2"/>
+          <rect x="120" y="255" width="18" height="65" rx="2"/>
+          <rect x="140" y="255" width="18" height="65" rx="2"/>
+          <rect x="160" y="255" width="18" height="65" rx="2"/>
+          <rect x="52" y="255" width="11" height="40" fill="#E5C773"/>
+          <rect x="72" y="255" width="11" height="40" fill="#E5C773"/>
+          <rect x="112" y="255" width="11" height="40" fill="#E5C773"/>
+          <rect x="132" y="255" width="11" height="40" fill="#E5C773"/>
+          <rect x="152" y="255" width="11" height="40" fill="#E5C773"/>
+        </g>
+      </svg>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="eyebrow">Hanoi, Vietnam</p>
+          <h1 class="hero-title">Đặng Thủy Linh</h1>
+          <p class="hero-script">Aspiring Luxury Hotelier &amp; Classical Pianist</p>
+
+          <p class="hero-lead">
+            4th-Year Hospitality Management Scholar at <strong>Foreign Trade University (FTU)</strong>.
+            Forged in luxury hospitality at <strong>Novotel Hanoi</strong>, <strong>Fairmont Hanoi</strong>, and <strong>Hyatt Regency Danang</strong>,
+            and shaped by <strong>17 years of classical piano</strong>, vocals, and fine arts.
+          </p>
+
+          <ul class="hero-tags" aria-label="Core specialties">
+            <li>Hotel Sales &amp; Operations</li>
+            <li>People &amp; Culture</li>
+            <li>ABRSM Piano &amp; Vocals</li>
+          </ul>
+
+          <div class="hero-actions">
+            <a href="#about" class="btn-gold">Explore Work</a>
+            <button type="button" class="btn-ghost-gold" data-open-cv>Open Full CV</button>
+            <a href="#contact" class="btn-text-gold">Contact Linh</a>
+          </div>
+        </div>
+
+        <div class="hero-portrait-wrap reveal">
+          <div class="portrait-frame">
+            <div class="portrait-arch photo-slot" data-slot-id="hero-portrait">
+              <img class="slot-img" alt="Portrait of Đặng Thủy Linh" />
+              <div class="slot-placeholder">
+                <svg class="slot-svg-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                  <rect x="4" y="6" width="24" height="20" rx="2" stroke="currentColor" stroke-width="1.3"/>
+                  <circle cx="16" cy="14" r="3.5" stroke="currentColor" stroke-width="1.3"/>
+                  <path d="M9.5 23c1.5-3 3.8-4.5 6.5-4.5s5 1.5 6.5 4.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+                </svg>
+                <strong>Personal Portrait</strong>
+                <small>Choose a vertical portrait photo</small>
+              </div>
+              <div class="slot-controls">
+                <label class="slot-upload-btn">
+                  Upload Portrait <input type="file" accept="image/*" hidden />
+                </label>
+                <button type="button" class="slot-clear-btn" hidden>Remove</button>
+              </div>
+            </div>
+            <div class="portrait-ring" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Luxury Credential Ribbon -->
+      <div class="container hero-ribbon reveal">
+        <div class="ribbon-item">
+          <span class="ribbon-kicker">Education</span>
+          <span class="ribbon-val">FTU · K62 CLC Hospitality</span>
+        </div>
+        <div class="ribbon-sep" aria-hidden="true"></div>
+        <div class="ribbon-item">
+          <span class="ribbon-kicker">Hospitality</span>
+          <span class="ribbon-val">Novotel · Fairmont · Hyatt Regency</span>
+        </div>
+        <div class="ribbon-sep" aria-hidden="true"></div>
+        <div class="ribbon-item">
+          <span class="ribbon-kicker">Languages</span>
+          <span class="ribbon-val">IELTS 7.5 · Mandarin HSK 3</span>
+        </div>
+        <div class="ribbon-sep" aria-hidden="true"></div>
+        <div class="ribbon-item">
+          <span class="ribbon-kicker">Music &amp; Arts</span>
+          <span class="ribbon-val">Piano · Guitar · Vocals · Painting</span>
+        </div>
+      </div>
+      <a href="#about" id="hero-scroll-cue" class="hero-scroll-cue" aria-label="Scroll down to About section">
+        <span>Scroll</span>
+        <i></i>
+      </a>
+      <div class="piano-keys-trim" aria-hidden="true"></div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 1: ABOUT ME — CHAMPAGNE IVORY & NAVY (Image 2 Palette)
+    ============================================================= -->
+    <section id="about" class="section section-cream">
+      <!-- Piano Lid Curves, Gold Strings & Navy-Gold Glow Backdrop -->
+      <svg class="section-piano-backdrop section-piano-cream" viewBox="0 0 1200 620" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true">
+        <defs>
+          <radialGradient id="creamPianoGlow" cx="82%" cy="28%" r="48%">
+            <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.24"/>
+            <stop offset="60%" stop-color="#1E3C8A" stop-opacity="0.09"/>
+            <stop offset="100%" stop-color="#F4ECD6" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <circle cx="960" cy="180" r="320" fill="url(#creamPianoGlow)"/>
+        <g stroke="#7C5C14" stroke-opacity="0.24" stroke-width="1.25">
+          <path d="M-40 430 C240 310, 490 520, 780 350 C960 245, 1110 295, 1260 180"/>
+          <path d="M-40 460 C260 345, 510 545, 800 380 C980 275, 1130 325, 1260 210" stroke-opacity="0.65"/>
+          <path d="M620 40 C790 120, 940 70, 1220 210" stroke="#0B1B46" stroke-opacity="0.16"/>
+        </g>
+        <g stroke="#8E6816" stroke-opacity="0.28" stroke-width="1.15">
+          <line x1="1060" y1="60" x2="1060" y2="540"/>
+          <line x1="1076" y1="80" x2="1076" y2="520"/>
+          <line x1="1092" y1="100" x2="1092" y2="500"/>
+          <line x1="1108" y1="120" x2="1108" y2="480"/>
+        </g>
+        <g stroke="#0B1B46" stroke-opacity="0.18" stroke-width="1">
+          <rect x="880" y="545" width="16" height="60" rx="1"/>
+          <rect x="898" y="545" width="16" height="60" rx="1"/>
+          <rect x="916" y="545" width="16" height="60" rx="1"/>
+          <rect x="934" y="545" width="16" height="60" rx="1"/>
+          <rect x="952" y="545" width="16" height="60" rx="1"/>
+          <rect x="891" y="545" width="10" height="36" fill="#0B1B46" fill-opacity="0.18"/>
+          <rect x="909" y="545" width="10" height="36" fill="#0B1B46" fill-opacity="0.18"/>
+          <rect x="945" y="545" width="10" height="36" fill="#0B1B46" fill-opacity="0.18"/>
+        </g>
+      </svg>
+      <div class="container">
+        <div class="section-header section-header-left reveal">
+          <p class="eyebrow eyebrow-dark">About</p>
+          <h2 class="section-title">Where Cultural Curiosity Meets Hospitality</h2>
+          <p class="section-script-dark">Hospitality Management at Foreign Trade University</p>
+        </div>
+
+        <div class="about-layout">
+          <div class="about-narrative reveal">
+            <p class="drop-cap">
+              Born in <strong>2005</strong> in Hanoi, I am a 4th-year student majoring in <strong>Hospitality Management</strong>
+              (High-Quality Program — <em>K62 CLC QTKS</em>) at <strong>Foreign Trade University (FTU)</strong>.
+              With a strong academic foundation and hands-on internships across hotel sales, people &amp; culture, and front office operations,
+              I aim to build a long-term career as a dedicated, professional hotelier.
+            </p>
+            <p>
+              Outside of work and university, I love <strong>reading novels</strong>, <strong>playing piano and guitar</strong>,
+              <strong>singing</strong>, <strong>painting</strong>, and especially <strong>traveling to explore new cultures</strong>.
+              Experiencing different traditions and connecting with people from diverse backgrounds inspired me to pursue Hospitality Management—a field
+              where cross-cultural understanding, careful organization, and genuine warmth come together every day.
+            </p>
+          </div>
+
+          <aside class="about-sidebar reveal">
+            <div class="ivory-dossier-card">
+              <div class="dossier-header">
+                <span class="dossier-tag">Profile Summary</span>
+                <h3>Đặng Thủy Linh</h3>
+              </div>
+              <dl class="dossier-list">
+                <div>
+                  <dt>Year of Birth</dt>
+                  <dd>2005</dd>
+                </div>
+                <div>
+                  <dt>University</dt>
+                  <dd>Foreign Trade University (FTU)</dd>
+                </div>
+                <div>
+                  <dt>Cohort &amp; Major</dt>
+                  <dd>Year 4 · Hospitality Management (K62 CLC)</dd>
+                </div>
+                <div>
+                  <dt>Languages</dt>
+                  <dd>Vietnamese (Native), English (IELTS 7.5), Mandarin (HSK 3)</dd>
+                </div>
+                <div>
+                  <dt>Aspiration</dt>
+                  <dd>Luxury Hotelier &amp; Cross-Cultural Leader</dd>
+                </div>
+                <div>
+                  <dt>Interests</dt>
+                  <dd>Literature, Piano, Singing, Guitar, Painting, Cultural Travel</dd>
+                </div>
+              </dl>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 2: WORK EXPERIENCE — DEEP MIDNIGHT NAVY (Images 1 & 3)
+    ============================================================= -->
+    <section id="experience" class="section section-navy">
+      <!-- Soundwaves, Grand Piano Lid Curves, Gold Strings & Navy-Gold Glow -->
+      <svg class="section-piano-backdrop section-piano-navy" viewBox="0 0 1200 760" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true">
+        <defs>
+          <radialGradient id="expPianoGlow" cx="18%" cy="32%" r="50%">
+            <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.28"/>
+            <stop offset="55%" stop-color="#1E3C8A" stop-opacity="0.16"/>
+            <stop offset="100%" stop-color="#05102E" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <circle cx="230" cy="240" r="340" fill="url(#expPianoGlow)"/>
+        <circle cx="1010" cy="560" r="280" fill="url(#expPianoGlow)" opacity="0.72"/>
+        <g stroke="#E5C773" stroke-opacity="0.28" stroke-width="1.3">
+          <path d="M-60 210 C220 90, 480 330, 780 165 C980 60, 1120 120, 1260 50"/>
+          <path d="M-60 242 C240 125, 500 355, 800 195 C1000 90, 1140 150, 1260 80" stroke-opacity="0.62"/>
+          <path d="M-40 610 C260 480, 560 690, 880 540 C1050 460, 1160 510, 1260 440" stroke-opacity="0.52"/>
+        </g>
+        <g stroke="#F4E2A9" stroke-opacity="0.30" stroke-width="1.1">
+          <line x1="88" y1="80" x2="88" y2="680"/>
+          <line x1="104" y1="110" x2="104" y2="650"/>
+          <line x1="120" y1="140" x2="120" y2="620"/>
+          <line x1="136" y1="170" x2="136" y2="590"/>
+          <line x1="1090" y1="120" x2="1090" y2="660"/>
+          <line x1="1106" y1="150" x2="1106" y2="630"/>
+        </g>
+        <circle cx="1010" cy="210" r="145" stroke="#E5C773" stroke-opacity="0.16" stroke-dasharray="4 6"/>
+      </svg>
+      <div class="container">
+        <div class="section-header section-header-left reveal">
+          <p class="eyebrow">Work Experience</p>
+          <h2 class="section-title">Luxury Hospitality Experience</h2>
+          <p class="section-script">Hotel Sales, People Culture &amp; Front Office</p>
+        </div>
+
+        <div class="timeline-wrapper">
+          <!-- Novotel Hanoi -->
+          <article class="exp-card reveal">
+            <div class="exp-header">
+              <div>
+                <span class="exp-period">10/2026 – Present</span>
+                <h3 class="exp-company">Novotel Hanoi</h3>
+                <p class="exp-role">Sales Intern</p>
+              </div>
+              <span class="exp-badge">Current Role · Hotel Sales</span>
+            </div>
+
+            <div class="exp-body">
+              <ul class="exp-bullets">
+                <li>
+                  <strong>Quotations &amp; Contract Administration:</strong> Prepared client price quotations, drafted sales agreements, handled contract liquidation paperwork, and coordinated VAT invoicing procedures.
+                </li>
+                <li>
+                  <strong>Approval Routing &amp; Client Coordination:</strong> Managed internal contract approval submissions across departments while supporting timely correspondence with corporate and event clients.
+                </li>
+                <li>
+                  <strong>Hospitality Systems (Delphi &amp; Opera):</strong> Operated industry-standard hotel sales and property management systems (<strong>Delphi</strong> and <strong>Opera</strong>) to manage bookings, room blocks, event functions, and client profiles accurately.
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Fairmont Hanoi -->
+          <article class="exp-card reveal">
+            <div class="exp-header">
+              <div>
+                <span class="exp-period">05/2026 – 08/2026</span>
+                <h3 class="exp-company">Fairmont Hanoi</h3>
+                <p class="exp-role">People and Culture Intern</p>
+              </div>
+              <span class="exp-badge">Luxury Urban Flagship</span>
+            </div>
+
+            <div class="exp-body">
+              <ul class="exp-bullets">
+                <li>
+                  <strong>Stakeholder Communication:</strong> Coordinated seamlessly with candidates, employees, department heads, and external partners to foster responsive, people-centered operations.
+                </li>
+                <li>
+                  <strong>Organization &amp; HR Operations:</strong> Managed interview schedules, training arrangements, employee records, and internship documentation with meticulous accuracy.
+                </li>
+                <li>
+                  <strong>Event Coordination:</strong> Assisted in organizing orientations, training sessions, and signature internal celebrations—supporting smooth end-to-end execution, including Receptionist Day and Internship Graduation milestones.
+                </li>
+              </ul>
+
+              <!-- Photo Gallery for Fairmont Hanoi (3 Upload Slots) -->
+              <div class="gallery-subhead">
+                <span>Fairmont Hanoi Gallery</span>
+              </div>
+              <div class="photo-grid photo-grid-3">
+                <div class="photo-slot" data-slot-id="exp-fairmont-1">
+                  <img class="slot-img" alt="Fairmont Hanoi People and Culture team" />
+                  <div class="slot-placeholder">
+                    <svg class="slot-svg-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                      <rect x="3.5" y="6.5" width="25" height="19" rx="2" stroke="currentColor" stroke-width="1.3"/>
+                      <circle cx="11.5" cy="13" r="2" stroke="currentColor" stroke-width="1.3"/>
+                      <path d="M5 23l6.5-6 4.5 4 4-3.5 6.5 5.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <strong>People &amp; Culture Team</strong>
+                    <small>Add Fairmont internship photo</small>
+                  </div>
+                  <div class="slot-controls">
+                    <label class="slot-upload-btn">
+                      Upload Photo <input type="file" accept="image/*" hidden />
+                    </label>
+                    <button type="button" class="slot-clear-btn" hidden>Remove</button>
+                  </div>
+                </div>
+
+                <div class="photo-slot" data-slot-id="exp-fairmont-2">
+                  <img class="slot-img" alt="Fairmont Hanoi internal event coordination" />
+                  <div class="slot-placeholder">
+                    <svg class="slot-svg-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                      <rect x="3.5" y="6.5" width="25" height="19" rx="2" stroke="currentColor" stroke-width="1.3"/>
+                      <circle cx="11.5" cy="13" r="2" stroke="currentColor" stroke-width="1.3"/>
+                      <path d="M5 23l6.5-6 4.5 4 4-3.5 6.5 5.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <strong>Event Coordination</strong>
+                    <small>Add event or orientation photo</small>
+                  </div>
+                  <div class="slot-controls">
+                    <label class="slot-upload-btn">
+                      Upload Photo <input type="file" accept="image/*" hidden />
+                    </label>
+                    <button type="button" class="slot-clear-btn" hidden>Remove</button>
+                  </div>
+                </div>
+
+                <div class="photo-slot" data-slot-id="exp-fairmont-3">
+                  <img class="slot-img" alt="Fairmont Hanoi graduation milestone" />
+                  <div class="slot-placeholder">
+                    <svg class="slot-svg-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                      <rect x="3.5" y="6.5" width="25" height="19" rx="2" stroke="currentColor" stroke-width="1.3"/>
+                      <circle cx="11.5" cy="13" r="2" stroke="currentColor" stroke-width="1.3"/>
+                      <path d="M5 23l6.5-6 4.5 4 4-3.5 6.5 5.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <strong>Internship Graduation</strong>
+                    <small>Add celebration photo</small>
+                  </div>
+                  <div class="slot-controls">
+                    <label class="slot-upload-btn">
+                      Upload Photo <input type="file" accept="image/*" hidden />
+                    </label>
+                    <button type="button" class="slot-clear-btn" hidden>Remove</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Hyatt Regency Danang -->
+          <article class="exp-card reveal">
+            <div class="exp-header">
+              <div>
+                <span class="exp-period">05/2025 – 08/2025</span>
+                <h3 class="exp-company">Hyatt Regency Danang Resort and Spa</h3>
+                <p class="exp-role">Front Office Intern</p>
+              </div>
+              <span class="exp-badge">Five-Star Coastal Resort</span>
+            </div>
+
+            <div class="exp-body">
+              <ul class="exp-bullets">
+                <li>
+                  <strong>Concierge:</strong> Answered guest inquiries about resort services, curated dining and wellness recommendations, and shared insights on local Da Nang attractions.
+                </li>
+                <li>
+                  <strong>Guest Services:</strong> Handled guest requests and resolved service complaints with poise and empathy, coordinating closely across housekeeping, F&amp;B, and engineering.
+                </li>
+                <li>
+                  <strong>Front Desk:</strong> Executed seamless check-in procedures, verified reservations, and maintained accurate guest profile updates.
+                </li>
+                <li>
+                  <strong>Butler Service:</strong> Delivered personalized care and thoughtful VIP recognition, elevating the premium resort guest experience and satisfaction.
+                </li>
+              </ul>
+
+              <div class="gallery-subhead">
+                <span>Hyatt Regency Danang Gallery</span>
+              </div>
+              <div class="photo-grid photo-grid-3">
+                <div class="photo-slot" data-slot-id="exp-hyatt-1">
+                  <img class="slot-img" alt="Hyatt Regency Danang Front Office" />
+                  <div class="slot-placeholder">
+                    <svg class="slot-svg-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                      <rect x="3.5" y="6.5" width="25" height="19" rx="2" stroke="currentColor" stroke-width="1.3"/>
+                      <circle cx="11.5" cy="13" r="2" stroke="currentColor" stroke-width="1.3"/>
+                      <path d="M5 23l6.5-6 4.5 4 4-3.5 6.5 5.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <strong>Front Office &amp; Concierge</strong>
+                    <small>Add resort front desk photo</small>
+                  </div>
+                  <div class="slot-controls">
+                    <label class="slot-upload-btn">
+                      Upload Photo <input type="file" accept="image/*" hidden />
+                    </label>
+                    <button type="button" class="slot-clear-btn" hidden>Remove</button>
+                  </div>
+                </div>
+
+                <div class="photo-slot" data-slot-id="exp-hyatt-2">
+                  <img class="slot-img" alt="Hyatt Regency Danang Butler and Guest Services" />
+                  <div class="slot-placeholder">
+                    <svg class="slot-svg-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                      <rect x="3.5" y="6.5" width="25" height="19" rx="2" stroke="currentColor" stroke-width="1.3"/>
+                      <circle cx="11.5" cy="13" r="2" stroke="currentColor" stroke-width="1.3"/>
+                      <path d="M5 23l6.5-6 4.5 4 4-3.5 6.5 5.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <strong>Butler &amp; Guest Services</strong>
+                    <small>Add VIP service photo</small>
+                  </div>
+                  <div class="slot-controls">
+                    <label class="slot-upload-btn">
+                      Upload Photo <input type="file" accept="image/*" hidden />
+                    </label>
+                    <button type="button" class="slot-clear-btn" hidden>Remove</button>
+                  </div>
+                </div>
+
+                <div class="photo-slot" data-slot-id="exp-hyatt-3">
+                  <img class="slot-img" alt="Hyatt Regency Danang resort team" />
+                  <div class="slot-placeholder">
+                    <svg class="slot-svg-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                      <rect x="3.5" y="6.5" width="25" height="19" rx="2" stroke="currentColor" stroke-width="1.3"/>
+                      <circle cx="11.5" cy="13" r="2" stroke="currentColor" stroke-width="1.3"/>
+                      <path d="M5 23l6.5-6 4.5 4 4-3.5 6.5 5.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <strong>Resort Team</strong>
+                    <small>Add Danang internship photo</small>
+                  </div>
+                  <div class="slot-controls">
+                    <label class="slot-upload-btn">
+                      Upload Photo <input type="file" accept="image/*" hidden />
+                    </label>
+                    <button type="button" class="slot-clear-btn" hidden>Remove</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="piano-keys-trim" aria-hidden="true"></div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 3: ACADEMIC ACHIEVEMENTS — CHAMPAGNE IVORY
+    ============================================================= -->
+    <section id="academics" class="section section-cream">
+      <!-- Soundwaves, Grand Piano Lid Curves & Vertical Gold Strings Backdrop -->
+      <svg class="section-piano-backdrop section-piano-cream" viewBox="0 0 1200 660" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true">
+        <defs>
+          <radialGradient id="acadPianoGlow" cx="20%" cy="25%" r="50%">
+            <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.24"/>
+            <stop offset="60%" stop-color="#1E3C8A" stop-opacity="0.10"/>
+            <stop offset="100%" stop-color="#F4ECD6" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <circle cx="240" cy="180" r="320" fill="url(#acadPianoGlow)"/>
+        <circle cx="980" cy="480" r="260" fill="url(#acadPianoGlow)" opacity="0.8"/>
+        <g stroke="#7C5C14" stroke-opacity="0.25" stroke-width="1.3">
+          <path d="M-40 500 C250 370, 520 580, 820 410 C1000 310, 1130 350, 1260 250"/>
+          <path d="M-40 532 C270 402, 540 605, 840 440 C1020 340, 1150 380, 1260 280" stroke-opacity="0.65"/>
+          <path d="M480 60 C720 170, 920 60, 1240 190" stroke="#0B1B46" stroke-opacity="0.18"/>
+        </g>
+        <g stroke="#8E6816" stroke-opacity="0.30" stroke-width="1.15">
+          <line x1="72" y1="60" x2="72" y2="580"/>
+          <line x1="88" y1="85" x2="88" y2="555"/>
+          <line x1="104" y1="110" x2="104" y2="530"/>
+          <line x1="120" y1="135" x2="120" y2="505"/>
+        </g>
+        <g stroke="#0B1B46" stroke-opacity="0.2" stroke-width="1">
+          <rect x="960" y="585" width="16" height="65" rx="1"/>
+          <rect x="978" y="585" width="16" height="65" rx="1"/>
+          <rect x="996" y="585" width="16" height="65" rx="1"/>
+          <rect x="1014" y="585" width="16" height="65" rx="1"/>
+          <rect x="1032" y="585" width="16" height="65" rx="1"/>
+          <rect x="971" y="585" width="10" height="38" fill="#0B1B46" fill-opacity="0.2"/>
+          <rect x="989" y="585" width="10" height="38" fill="#0B1B46" fill-opacity="0.2"/>
+          <rect x="1025" y="585" width="10" height="38" fill="#0B1B46" fill-opacity="0.2"/>
+        </g>
+      </svg>
+      <div class="container">
+        <div class="section-header section-header-left reveal">
+          <p class="eyebrow eyebrow-dark">Education &amp; Credentials</p>
+          <h2 class="section-title">Academic Excellence &amp; Certifications</h2>
+          <p class="section-script-dark">Foreign Trade University &amp; Foreign Language Specialized School</p>
+        </div>
+
+        <!-- Education Cards -->
+        <div class="edu-grid reveal">
+          <article class="edu-card edu-card-featured">
+            <div class="edu-top">
+              <span class="edu-years">2023 – Present</span>
+              <span class="edu-pill">GPA 3.8 / 4.0</span>
+            </div>
+            <h3>Foreign Trade University (FTU)</h3>
+            <p class="edu-degree">Bachelor’s in Hospitality Management · High-Quality Program (K62 CLC QTKS)</p>
+            <div class="scholarship-banner">
+              <span class="schol-icon">★</span>
+              <div>
+                <strong>3-Time Recipient — Type-A Academic Excellence Scholarship</strong>
+                <p>Awarded FTU’s highest merit scholarship (<em>Học bổng Khuyến khích học tập loại A</em>) across three consecutive terms for top cohort academic standing.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="edu-card">
+            <div class="edu-top">
+              <span class="edu-years">2020 – 2023</span>
+              <span class="edu-pill">GPA 9.4 / 10</span>
+            </div>
+            <h3>Foreign Language Specialized School (FLSS)</h3>
+            <p class="edu-degree">THPT Chuyên Ngoại Ngữ · English Specialized Class</p>
+            <p class="edu-note">
+              Trained in an intensive bilingual academic environment, cultivating articulate English communication,
+              cross-cultural awareness, and active leadership in music and environmental clubs.
+            </p>
+          </article>
+        </div>
+
+        <!-- Certifications & Language Mastery -->
+        <div class="cert-grid reveal" aria-label="Certifications and languages">
+          <article class="cert-card">
+            <span class="cert-year">2026</span>
+            <h4>Chinese Proficiency — HSK Level 3</h4>
+            <p>Mandarin Chinese certification supporting cross-cultural guest relations across Asia-Pacific.</p>
+          </article>
+
+          <article class="cert-card">
+            <span class="cert-year">2024</span>
+            <h4>CTH Hospitality Practice — Level 2</h4>
+            <p>Confederation of Tourism &amp; Hospitality certificate validating international operational standards.</p>
+          </article>
+
+          <article class="cert-card">
+            <span class="cert-year">2022</span>
+            <h4>IELTS — 7.5</h4>
+            <p>Proficient English communication for luxury hospitality operations, sales, and partner coordination.</p>
+          </article>
+
+          <article class="cert-card">
+            <span class="cert-year">2022</span>
+            <h4>Microsoft Office Specialist — Excel</h4>
+            <p>Certified data modeling, scheduling, and analytical fluency for hotel operations and HR reporting.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 4: ARTISTIC PURSUITS — DEEP MIDNIGHT NAVY (MUSIC & ART)
+    ============================================================= -->
+    <section id="artistry" class="section section-navy artistry-section">
+      <!-- Grand Piano Lid Curves, Gold Strings, Soundwaves & Navy-Gold Glow -->
+      <svg class="section-piano-backdrop section-piano-navy" viewBox="0 0 1200 760" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true">
+        <defs>
+          <radialGradient id="artPianoGlow" cx="78%" cy="28%" r="52%">
+            <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.30"/>
+            <stop offset="55%" stop-color="#1E3C8A" stop-opacity="0.18"/>
+            <stop offset="100%" stop-color="#05102E" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <circle cx="940" cy="220" r="340" fill="url(#artPianoGlow)"/>
+        <circle cx="240" cy="540" r="280" fill="url(#artPianoGlow)" opacity="0.72"/>
+        <g stroke="#E5C773" stroke-opacity="0.30" stroke-width="1.35">
+          <path d="M-40 180 C250 60, 520 290, 820 130 C1000 35, 1140 95, 1260 40"/>
+          <path d="M-40 214 C270 94, 540 324, 840 164 C1020 69, 1160 129, 1260 74" stroke-opacity="0.6"/>
+          <path d="M-40 580 C260 460, 560 660, 880 510 C1050 430, 1160 480, 1260 410" stroke-opacity="0.5"/>
+        </g>
+        <g stroke="#F4E2A9" stroke-opacity="0.32" stroke-width="1.15">
+          <line x1="1060" y1="60" x2="1060" y2="690"/>
+          <line x1="1076" y1="90" x2="1076" y2="660"/>
+          <line x1="1092" y1="120" x2="1092" y2="630"/>
+          <line x1="1108" y1="150" x2="1108" y2="600"/>
+        </g>
+        <ellipse cx="940" cy="220" rx="220" ry="130" transform="rotate(-14 940 220)" stroke="#E5C773" stroke-opacity="0.22"/>
+      </svg>
+
+      <!-- Subtle Musical Staff Backdrop -->
+      <div class="music-staff-bg" aria-hidden="true">
+        <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+          <line x1="0" y1="20" x2="1200" y2="20" />
+          <line x1="0" y1="40" x2="1200" y2="40" />
+          <line x1="0" y1="60" x2="1200" y2="60" />
+          <line x1="0" y1="80" x2="1200" y2="80" />
+          <line x1="0" y1="100" x2="1200" y2="100" />
+        </svg>
+      </div>
+
+      <div class="container">
+        <div class="section-header section-header-left reveal">
+          <p class="eyebrow">Music &amp; Fine Arts</p>
+          <h2 class="section-title">Piano, Vocals &amp; Stagecraft</h2>
+          <p class="section-script">17 Years of ABRSM Piano, CMC &amp; FTU Music Club</p>
+        </div>
+
+        <div class="artistry-intro artistry-intro-left reveal">
+          <p>
+            With <strong>17 years of dedicated piano training</strong> certified by the
+            <strong>ABRSM (Associated Board of the Royal Schools of Music, UK)</strong>, piano and vocal performance
+            form the core of my musical journey. As a proud member of <strong>CMC (CNN Music Club)</strong> in high school
+            and <strong>FTU Music Club</strong> at Foreign Trade University, I have had the joy of singing and performing
+            piano live on stage—while enjoying acoustic guitar and painting on the side as creative hobbies.
+          </p>
+        </div>
+
+        <!-- Musical & Artistic Disciplines -->
+        <div class="art-pillars reveal">
+          <article class="art-card">
+            <svg class="art-svg-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <rect x="4" y="6" width="24" height="20" rx="2" stroke="currentColor" stroke-width="1.3"/>
+              <path d="M10 6v12M16 6v12M22 6v12M4 18h24" stroke="currentColor" stroke-width="1.2"/>
+              <rect x="8.5" y="6" width="3" height="8" fill="currentColor"/>
+              <rect x="14.5" y="6" width="3" height="8" fill="currentColor"/>
+              <rect x="20.5" y="6" width="3" height="8" fill="currentColor"/>
+            </svg>
+            <h3>17 Years of Piano · ABRSM</h3>
+            <p>Formally trained for 17 years with certification from the UK’s Royal Schools of Music (ABRSM), combining classical mastery with expressive performance.</p>
+          </article>
+
+          <article class="art-card">
+            <svg class="art-svg-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <rect x="12" y="4" width="8" height="14" rx="4" stroke="currentColor" stroke-width="1.3"/>
+              <path d="M8 14a8 8 0 0 0 16 0M16 22v6M11.5 28h9" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+            </svg>
+            <h3>Vocals &amp; Stage Presence</h3>
+            <p>Confident live vocalist who loves taking the spotlight—delivering poised, heartfelt performances across school and university stages.</p>
+          </article>
+
+          <article class="art-card">
+            <svg class="art-svg-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <circle cx="10" cy="23" r="3.5" stroke="currentColor" stroke-width="1.3"/>
+              <circle cx="23" cy="20" r="3.5" stroke="currentColor" stroke-width="1.3"/>
+              <path d="M13.5 23V9.5l13-3.5V20" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <h3>CMC &amp; FTU Music Club</h3>
+            <p>Active performer in high school’s <strong>CMC (CNN Music Club)</strong> and university’s <strong>FTU Music Club</strong>, collaborating on live shows and concerts.</p>
+          </article>
+
+          <article class="art-card">
+            <svg class="art-svg-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <path d="M16 5C9.5 5 5 9.8 5 15.5c0 4.8 3.6 7.5 6.8 7.5 1.8 0 2.7 1.1 2.4 2.4-.3 1.2.6 2.1 2 2.1 6.2 0 10.8-4.5 10.8-11C27 9.8 22.4 5 16 5Z" stroke="currentColor" stroke-width="1.3"/>
+              <circle cx="11" cy="13" r="1.4" fill="currentColor"/>
+              <circle cx="16" cy="10.5" r="1.4" fill="currentColor"/>
+              <circle cx="21" cy="13.5" r="1.4" fill="currentColor"/>
+            </svg>
+            <h3>Acoustic Guitar &amp; Painting</h3>
+            <p>Supporting creative hobbies beyond piano and vocals—strumming acoustic guitar for casual sessions and sketching or painting in my free time.</p>
+          </article>
+        </div>
+
+        <!-- Interactive Grand Piano inside Artistry -->
+        <div id="piano-interlude" class="piano-showcase reveal" aria-label="Interactive Grand Piano">
+          <div class="piano-top-bar">
+            <div>
+              <p class="eyebrow">Interactive Piano</p>
+              <h3 class="piano-heading">Play a Note on the Keys</h3>
+              <p class="piano-sub">Click, tap, or press your keyboard keys (Z–M, Q–U) to hear a grand piano</p>
+            </div>
+            <div class="piano-controls">
+              <div class="piano-note-readout" aria-live="polite">
+                <span>Note</span>
+                <strong id="piano-active-note">—</strong>
+              </div>
+              <button type="button" id="piano-sustain-btn" class="btn-ghost-gold btn-sm is-active" aria-pressed="true">
+                Sustain: On
+              </button>
+              <button type="button" id="piano-demo-btn" class="btn-gold btn-sm">
+                Play Melody
+              </button>
+            </div>
+          </div>
+
+          <div class="piano-fallboard" aria-hidden="true">
+            <span class="fallboard-line"></span>
+            <span class="fallboard-brand">Grand Piano · Two Octaves</span>
+            <span class="fallboard-line"></span>
+          </div>
+
+          <div class="piano-scroll-wrap">
+            <div id="piano-keyboard" class="piano-keyboard" role="group" aria-label="Two-octave playable piano keyboard">
+              <!-- Octave 4 -->
+              <div class="piano-octave">
+                <button type="button" class="key-white" data-note="C4" data-freq="261.63" data-kbd="z"><span>C4</span><em>Z</em></button>
+                <button type="button" class="key-black kb-cs" data-note="C#4" data-freq="277.18" data-kbd="s"><em>S</em></button>
+                <button type="button" class="key-white" data-note="D4" data-freq="293.66" data-kbd="x"><span>D4</span><em>X</em></button>
+                <button type="button" class="key-black kb-ds" data-note="D#4" data-freq="311.13" data-kbd="d"><em>D</em></button>
+                <button type="button" class="key-white" data-note="E4" data-freq="329.63" data-kbd="c"><span>E4</span><em>C</em></button>
+                <button type="button" class="key-white" data-note="F4" data-freq="349.23" data-kbd="v"><span>F4</span><em>V</em></button>
+                <button type="button" class="key-black kb-fs" data-note="F#4" data-freq="369.99" data-kbd="g"><em>G</em></button>
+                <button type="button" class="key-white" data-note="G4" data-freq="392.00" data-kbd="b"><span>G4</span><em>B</em></button>
+                <button type="button" class="key-black kb-gs" data-note="G#4" data-freq="415.30" data-kbd="h"><em>H</em></button>
+                <button type="button" class="key-white" data-note="A4" data-freq="440.00" data-kbd="n"><span>A4</span><em>N</em></button>
+                <button type="button" class="key-black kb-as" data-note="A#4" data-freq="466.16" data-kbd="j"><em>J</em></button>
+                <button type="button" class="key-white" data-note="B4" data-freq="493.88" data-kbd="m"><span>B4</span><em>M</em></button>
+              </div>
+
+              <!-- Octave 5 -->
+              <div class="piano-octave">
+                <button type="button" class="key-white" data-note="C5" data-freq="523.25" data-kbd="q"><span>C5</span><em>Q</em></button>
+                <button type="button" class="key-black kb-cs" data-note="C#5" data-freq="554.37" data-kbd="2"><em>2</em></button>
+                <button type="button" class="key-white" data-note="D5" data-freq="587.33" data-kbd="w"><span>D5</span><em>W</em></button>
+                <button type="button" class="key-black kb-ds" data-note="D#5" data-freq="622.25" data-kbd="3"><em>3</em></button>
+                <button type="button" class="key-white" data-note="E5" data-freq="659.25" data-kbd="e"><span>E5</span><em>E</em></button>
+                <button type="button" class="key-white" data-note="F5" data-freq="698.46" data-kbd="r"><span>F5</span><em>R</em></button>
+                <button type="button" class="key-black kb-fs" data-note="F#5" data-freq="739.99" data-kbd="5"><em>5</em></button>
+                <button type="button" class="key-white" data-note="G5" data-freq="783.99" data-kbd="t"><span>G5</span><em>T</em></button>
+                <button type="button" class="key-black kb-gs" data-note="G#5" data-freq="830.61" data-kbd="6"><em>6</em></button>
+                <button type="button" class="key-white" data-note="A5" data-freq="880.00" data-kbd="y"><span>A5</span><em>Y</em></button>
+                <button type="button" class="key-black kb-as" data-note="A#5" data-freq="932.33" data-kbd="7"><em>7</em></button>
+                <button type="button" class="key-white" data-note="B5" data-freq="987.77" data-kbd="u"><span>B5</span><em>U</em></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="logo-grid reveal">
+          <div class="photo-slot photo-slot-logo" data-slot-id="art-logo-abrsm">
+            <img class="slot-img" alt="ABRSM logo" />
+            <div class="slot-placeholder">
+              <svg class="slot-svg-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <circle cx="16" cy="16" r="11" stroke="currentColor" stroke-width="1.3"/>
+                <path d="M13 20.5a2 2 0 1 1-4 0 2 2 0 0 1 4 0Zm0 0V11l9-2v9.5a2 2 0 1 1-4 0 2 2 0 0 1 4 0" stroke="currentColor" stroke-width="1.25" stroke-linecap="round"/>
+              </svg>
+              <strong>ABRSM</strong>
+              <small>Add Royal Schools of Music logo</small>
+            </div>
+            <div class="slot-controls">
+              <label class="slot-upload-btn">
+                Upload Logo <input type="file" accept="image/*" hidden />
+              </label>
+              <button type="button" class="slot-clear-btn" hidden>Remove</button>
+            </div>
+          </div>
+
+          <div class="photo-slot photo-slot-logo" data-slot-id="art-logo-cmc">
+            <img class="slot-img" alt="CMC CNN Music Club logo" />
+            <div class="slot-placeholder">
+              <svg class="slot-svg-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <circle cx="16" cy="16" r="11" stroke="currentColor" stroke-width="1.3"/>
+                <path d="M13 20.5a2 2 0 1 1-4 0 2 2 0 0 1 4 0Zm0 0V11l9-2v9.5a2 2 0 1 1-4 0 2 2 0 0 1 4 0" stroke="currentColor" stroke-width="1.25" stroke-linecap="round"/>
+              </svg>
+              <strong>CMC — CNN Music Club</strong>
+              <small>Add FLSS music club logo</small>
+            </div>
+            <div class="slot-controls">
+              <label class="slot-upload-btn">
+                Upload Logo <input type="file" accept="image/*" hidden />
+              </label>
+              <button type="button" class="slot-clear-btn" hidden>Remove</button>
+            </div>
+          </div>
+
+          <div class="photo-slot photo-slot-logo" data-slot-id="art-logo-fmc">
+            <img class="slot-img" alt="FTU Music Club logo" />
+            <div class="slot-placeholder">
+              <svg class="slot-svg-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <circle cx="16" cy="16" r="11" stroke="currentColor" stroke-width="1.3"/>
+                <path d="M13 20.5a2 2 0 1 1-4 0 2 2 0 0 1 4 0Zm0 0V11l9-2v9.5a2 2 0 1 1-4 0 2 2 0 0 1 4 0" stroke="currentColor" stroke-width="1.25" stroke-linecap="round"/>
+              </svg>
+              <strong>FTU Music Club</strong>
+              <small>Add FTU music club logo</small>
+            </div>
+            <div class="slot-controls">
+              <label class="slot-upload-btn">
+                Upload Logo <input type="file" accept="image/*" hidden />
+              </label>
+              <button type="button" class="slot-clear-btn" hidden>Remove</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3-Frame Museum Exhibition Gallery -->
+        <div class="gallery-subhead reveal">
+          <span>The Artist’s Exhibition</span>
+        </div>
+
+        <div class="photo-grid photo-grid-3 reveal">
+          <div class="photo-slot photo-slot-exhibit" data-slot-id="art-1">
+            <img class="slot-img" alt="Piano and ABRSM performance" />
+            <div class="slot-placeholder">
+              <svg class="slot-svg-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <rect x="3.5" y="6.5" width="25" height="19" rx="2" stroke="currentColor" stroke-width="1.3"/>
+                <circle cx="11.5" cy="13" r="2" stroke="currentColor" stroke-width="1.3"/>
+                <path d="M5 23l6.5-6 4.5 4 4-3.5 6.5 5.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <strong>Piano &amp; ABRSM</strong>
+              <small>Add recital or piano photo</small>
+            </div>
+            <div class="slot-controls">
+              <label class="slot-upload-btn">
+                Upload Photo <input type="file" accept="image/*" hidden />
+              </label>
+              <button type="button" class="slot-clear-btn" hidden>Remove</button>
+            </div>
+          </div>
+
+          <div class="photo-slot photo-slot-exhibit" data-slot-id="art-2">
+            <img class="slot-img" alt="Live stage vocals at CMC and FTU Music Club" />
+            <div class="slot-placeholder">
+              <svg class="slot-svg-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <rect x="3.5" y="6.5" width="25" height="19" rx="2" stroke="currentColor" stroke-width="1.3"/>
+                <circle cx="11.5" cy="13" r="2" stroke="currentColor" stroke-width="1.3"/>
+                <path d="M5 23l6.5-6 4.5 4 4-3.5 6.5 5.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <strong>Vocals &amp; Stage</strong>
+              <small>Add CMC or FTU Music Club stage photo</small>
+            </div>
+            <div class="slot-controls">
+              <label class="slot-upload-btn">
+                Upload Photo <input type="file" accept="image/*" hidden />
+              </label>
+              <button type="button" class="slot-clear-btn" hidden>Remove</button>
+            </div>
+          </div>
+
+          <div class="photo-slot photo-slot-exhibit" data-slot-id="art-3">
+            <img class="slot-img" alt="Guitar and painting hobbies" />
+            <div class="slot-placeholder">
+              <svg class="slot-svg-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <rect x="3.5" y="6.5" width="25" height="19" rx="2" stroke="currentColor" stroke-width="1.3"/>
+                <circle cx="11.5" cy="13" r="2" stroke="currentColor" stroke-width="1.3"/>
+                <path d="M5 23l6.5-6 4.5 4 4-3.5 6.5 5.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <strong>Guitar &amp; Painting</strong>
+              <small>Add artwork or guitar photo</small>
+            </div>
+            <div class="slot-controls">
+              <label class="slot-upload-btn">
+                Upload Photo <input type="file" accept="image/*" hidden />
+              </label>
+              <button type="button" class="slot-clear-btn" hidden>Remove</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="piano-keys-trim" aria-hidden="true"></div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 5: EXTRACURRICULAR & LEADERSHIP — CHAMPAGNE IVORY
+    ============================================================= -->
+    <section id="leadership" class="section section-cream">
+      <!-- Soundwaves, Grand Piano Lid Curves & Vertical Gold Strings Backdrop -->
+      <svg class="section-piano-backdrop section-piano-cream" viewBox="0 0 1200 660" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true">
+        <defs>
+          <radialGradient id="leadPianoGlow" cx="80%" cy="30%" r="48%">
+            <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.24"/>
+            <stop offset="60%" stop-color="#1E3C8A" stop-opacity="0.09"/>
+            <stop offset="100%" stop-color="#F4ECD6" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <circle cx="950" cy="200" r="310" fill="url(#leadPianoGlow)"/>
+        <circle cx="240" cy="480" r="250" fill="url(#leadPianoGlow)" opacity="0.75"/>
+        <g stroke="#7C5C14" stroke-opacity="0.24" stroke-width="1.3">
+          <path d="M-40 470 C240 350, 520 560, 810 390 C990 290, 1120 340, 1260 230"/>
+          <path d="M-40 502 C260 382, 540 585, 830 420 C1010 320, 1140 370, 1260 260" stroke-opacity="0.6"/>
+          <path d="M60 90 C320 200, 620 70, 960 190" stroke="#0B1B46" stroke-opacity="0.16"/>
+        </g>
+        <g stroke="#8E6816" stroke-opacity="0.28" stroke-width="1.15">
+          <line x1="1070" y1="70" x2="1070" y2="580"/>
+          <line x1="1086" y1="95" x2="1086" y2="555"/>
+          <line x1="1102" y1="120" x2="1102" y2="530"/>
+          <line x1="1118" y1="145" x2="1118" y2="505"/>
+        </g>
+      </svg>
+      <div class="container">
+        <div class="section-header section-header-left reveal">
+          <p class="eyebrow eyebrow-dark">Leadership &amp; Community</p>
+          <h2 class="section-title">Extracurriculars &amp; Community Service</h2>
+          <p class="section-script-dark">Student Governance, Child Advocacy &amp; Sustainability</p>
+        </div>
+
+        <div class="lead-grid reveal">
+          <!-- Class Secretary -->
+          <article class="lead-card">
+            <div class="lead-meta">
+              <span class="lead-tag">Student Governance · FTU</span>
+              <span class="lead-org">Class K62 — CLC QTKS</span>
+            </div>
+            <h3>Class Secretary (Bí thư Chi đoàn)</h3>
+            <p>
+              Serving as the elected Class Secretary for the High-Quality Hospitality Management cohort (K62 CLC QTKS) at Foreign Trade University.
+              Representing peers, coordinating academic and youth-union initiatives, fostering tight-knit cohort spirit, and bridging communication between students and faculty.
+            </p>
+          </article>
+
+          <!-- FHA -->
+          <article class="lead-card">
+            <div class="lead-meta">
+              <span class="lead-tag">Industry &amp; Mentorship · FTU</span>
+              <span class="lead-org">FHA — FTU Hospitality Association</span>
+            </div>
+            <h3>Member, Advisor &amp; External Relations Committee</h3>
+            <p>
+              Served on the <strong>External Relations Committee</strong>, communicating directly with corporate sponsors, distinguished guest speakers, and hospitality industry partners through email and formal correspondence.
+              Now serving as an <strong>Advisor</strong> mentoring junior members and shaping flagship hospitality events.
+            </p>
+          </article>
+
+          <!-- The Blosshine Vietnam -->
+          <article class="lead-card">
+            <div class="lead-meta">
+              <span class="lead-tag">Child Advocacy &amp; Charity</span>
+              <span class="lead-org">The Blosshine Vietnam</span>
+            </div>
+            <h3>Active Member &amp; Youth Educator</h3>
+            <p>
+              Dedicated member of a non-profit organization championing children’s welfare. Successfully organized
+              <strong>charity fundraising campaigns</strong>, taught <strong>English classes</strong> to underprivileged primary school children,
+              and delivered compassionate <strong>child sexual abuse prevention workshops</strong> empowering young students with self-protection awareness.
+            </p>
+          </article>
+
+          <!-- CNN Green School Club -->
+          <article class="lead-card">
+            <div class="lead-meta">
+              <span class="lead-tag">Environmental Stewardship · FLSS</span>
+              <span class="lead-org">CNN Green School Club</span>
+            </div>
+            <h3>Environmental Club Member</h3>
+            <p>
+              Championed campus sustainability at Foreign Language Specialized School through eco-fundraising,
+              <strong>milk carton recycling drives</strong>, <strong>scrap paper and plastic waste collection</strong>,
+              <strong>pre-loved clothing exchanges</strong>, and creative campaigns spreading environmental consciousness across the school community.
+            </p>
+          </article>
+        </div>
+
+        <div class="logo-grid reveal">
+          <div class="photo-slot photo-slot-cream photo-slot-logo" data-slot-id="lead-logo-fha">
+            <img class="slot-img" alt="FHA FTU Hospitality Association logo" />
+            <div class="slot-placeholder">
+              <svg class="slot-svg-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <path d="M16 4l9 4v7c0 6-4 10.2-9 13-5-2.8-9-7-9-13V8l9-4Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
+              </svg>
+              <strong>FHA</strong>
+              <small>Add FTU Hospitality Association logo</small>
+            </div>
+            <div class="slot-controls">
+              <label class="slot-upload-btn">
+                Upload Logo <input type="file" accept="image/*" hidden />
+              </label>
+              <button type="button" class="slot-clear-btn" hidden>Remove</button>
+            </div>
+          </div>
+
+          <div class="photo-slot photo-slot-cream photo-slot-logo" data-slot-id="lead-logo-blosshine">
+            <img class="slot-img" alt="The Blosshine Vietnam logo" />
+            <div class="slot-placeholder">
+              <svg class="slot-svg-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <path d="M16 4l9 4v7c0 6-4 10.2-9 13-5-2.8-9-7-9-13V8l9-4Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
+              </svg>
+              <strong>The Blosshine Vietnam</strong>
+              <small>Add community project logo</small>
+            </div>
+            <div class="slot-controls">
+              <label class="slot-upload-btn">
+                Upload Logo <input type="file" accept="image/*" hidden />
+              </label>
+              <button type="button" class="slot-clear-btn" hidden>Remove</button>
+            </div>
+          </div>
+
+          <div class="photo-slot photo-slot-cream photo-slot-logo" data-slot-id="lead-logo-greenschool">
+            <img class="slot-img" alt="CNN Green School Club logo" />
+            <div class="slot-placeholder">
+              <svg class="slot-svg-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <path d="M16 4l9 4v7c0 6-4 10.2-9 13-5-2.8-9-7-9-13V8l9-4Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
+              </svg>
+              <strong>CNN Green School Club</strong>
+              <small>Add FLSS environmental club logo</small>
+            </div>
+            <div class="slot-controls">
+              <label class="slot-upload-btn">
+                Upload Logo <input type="file" accept="image/*" hidden />
+              </label>
+              <button type="button" class="slot-clear-btn" hidden>Remove</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 6: CONTACT & INVITATION SUITE — DEEP MIDNIGHT NAVY
+    ============================================================= -->
+    <section id="contact" class="section section-navy contact-section">
+      <!-- Soundwaves, Grand Piano Lid Curves & Gold Strings Backdrop -->
+      <svg class="section-piano-backdrop section-piano-navy" viewBox="0 0 1200 620" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true">
+        <defs>
+          <radialGradient id="contactPianoGlow" cx="50%" cy="45%" r="55%">
+            <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.25"/>
+            <stop offset="60%" stop-color="#1E3C8A" stop-opacity="0.15"/>
+            <stop offset="100%" stop-color="#05102E" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <circle cx="600" cy="290" r="360" fill="url(#contactPianoGlow)"/>
+        <g stroke="#E5C773" stroke-opacity="0.24" stroke-width="1.25">
+          <path d="M-40 160 C260 50, 540 260, 860 110 C1040 30, 1160 80, 1260 40"/>
+          <path d="M-40 500 C280 390, 560 580, 880 440 C1050 370, 1160 420, 1260 360"/>
+          <line x1="68" y1="80" x2="68" y2="540"/>
+          <line x1="84" y1="110" x2="84" y2="510"/>
+          <line x1="1116" y1="80" x2="1116" y2="540"/>
+          <line x1="1132" y1="110" x2="1132" y2="510"/>
+        </g>
+      </svg>
+      <div class="container">
+        <div class="invitation-frame reveal">
+          <div class="invitation-corner tl" aria-hidden="true"></div>
+          <div class="invitation-corner tr" aria-hidden="true"></div>
+          <div class="invitation-corner bl" aria-hidden="true"></div>
+          <div class="invitation-corner br" aria-hidden="true"></div>
+
+          <p class="eyebrow">Contact</p>
+          <h2 class="section-title">Let’s Connect</h2>
+          <p class="section-script">Hanoi, Vietnam — Hospitality &amp; Performance Inquiries</p>
+
+          <div class="contact-grid">
+            <div class="contact-details">
+              <p class="contact-intro">
+                Whether you are seeking a dedicated hospitality professional, a bilingual people-and-culture coordinator,
+                or a classical pianist and vocalist for an upcoming event, I would be delighted to connect.
+              </p>
+
+              <ul class="contact-list">
+                <li>
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:thuylinhdangdtl@gmail.com">thuylinhdangdtl@gmail.com</a>
+                </li>
+                <li>
+                  <span class="contact-label">Phone</span>
+                  <a href="tel:+84387051030">(+84) 387 051 030</a>
+                </li>
+                <li>
+                  <span class="contact-label">Location</span>
+                  <span>Hanoi, Vietnam</span>
+                </li>
+                <li>
+                  <span class="contact-label">Resume</span>
+                  <button type="button" class="inline-link-btn" data-open-cv>Preview &amp; Download CV (PDF)</button>
+                </li>
+              </ul>
+            </div>
+
+            <form id="contact-form" class="contact-form">
+              <div class="form-row">
+                <label for="sender-name">Your Name</label>
+                <input id="sender-name" type="text" placeholder="e.g., Eleanor Vance" required />
+              </div>
+              <div class="form-row">
+                <label for="sender-email">Email Address</label>
+                <input id="sender-email" type="email" placeholder="name@company.com" required />
+              </div>
+              <div class="form-row">
+                <label for="sender-message">Message</label>
+                <textarea id="sender-message" rows="4" placeholder="Share an opportunity, hospitality inquiry, or musical collaboration..." required></textarea>
+              </div>
+              <button type="submit" class="btn-gold btn-full">Compose Email</button>
+              <p id="form-status" class="form-status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 <strong>Đặng Thủy Linh</strong></p>
+      <p class="footer-note">Hospitality Management · Hanoi, Vietnam</p>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       FLOATING VINYL MUSIC PLAYER (Passacaglia - Handel Halvorsen)
+  ============================================================= -->
+  <aside id="music-player" class="music-player" aria-label="Background music player">
+    <div class="player-main">
+      <button id="player-toggle" class="vinyl-btn" aria-label="Play or pause background music" title="Play / Pause">
+        <span class="vinyl-disc" aria-hidden="true">
+          <span class="vinyl-label"></span>
+        </span>
+      </button>
+
+      <div class="player-meta">
+        <span class="player-status" id="player-status-text">Paused</span>
+        <strong class="player-track">Passacaglia</strong>
+        <small class="player-artist">Handel - Halvorsen</small>
+      </div>
+
+      <div class="equalizer" id="equalizer" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
+      </div>
+
+      <button id="player-expand" class="player-expand-btn" aria-label="Open music options" title="Audio Source &amp; Volume">
+        <svg viewBox="0 0 20 20" width="14" height="14" fill="none" aria-hidden="true">
+          <path d="M3 6h14M3 10h14M3 14h14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          <circle cx="7" cy="6" r="1.5" fill="currentColor"/>
+          <circle cx="13" cy="10" r="1.5" fill="currentColor"/>
+          <circle cx="9" cy="14" r="1.5" fill="currentColor"/>
+        </svg>
+      </button>
+    </div>
+
+    <div id="player-drawer" class="player-drawer" hidden>
+      <div class="drawer-row">
+        <label for="volume-slider">Volume</label>
+        <input id="volume-slider" type="range" min="0" max="1" step="0.02" value="0.55" />
+      </div>
+
+      <p class="drawer-hint" id="audio-source-hint">
+        Playing Passacaglia - Handel Halvorsen
+      </p>
+
+      <div class="drawer-actions">
+        <label class="drawer-btn">
+          Choose Audio File
+          <input id="custom-audio-input" type="file" accept="audio/*" hidden />
+        </label>
+      </div>
+    </div>
+
+    <audio id="bg-audio" loop preload="auto">
+      <source src="assets/audio/passacaglia.m4a" type="audio/mp4" />
+    </audio>
+  </aside>
+
+  <!-- ============================================================
+       CURRICULUM VITAE MODAL
+  ============================================================= -->
+  <div id="cv-modal" class="cv-modal" role="dialog" aria-modal="true" aria-labelledby="cv-modal-title" hidden>
+    <div class="cv-modal-backdrop" data-close-cv></div>
+    <div class="cv-modal-dialog">
+      <div class="cv-modal-header">
+        <div>
+          <p class="eyebrow">CURRICULUM VITAE</p>
+          <h3 id="cv-modal-title">Đặng Thủy Linh — Hospitality Management</h3>
+        </div>
+        <div class="cv-modal-actions">
+          <a href="assets/docs/Dang_Thuy_Linh_CV.pdf" target="_blank" rel="noopener" class="btn-ghost-gold btn-sm">Open PDF</a>
+          <a href="assets/docs/Dang_Thuy_Linh_CV.pdf" download="Dang_Thuy_Linh_CV.pdf" class="btn-gold btn-sm">Download PDF</a>
+          <button type="button" class="cv-close-btn" data-close-cv aria-label="Close CV modal">✕</button>
+        </div>
+      </div>
+      <div class="cv-modal-body">
+        <img src="assets/docs/cv-preview.png" alt="Đặng Thủy Linh Curriculum Vitae" class="cv-preview-img" />
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
